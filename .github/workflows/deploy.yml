@@ -187,7 +187,7 @@ jobs:
       # Sticky: keyed by `header`, so re-pushes update the same comment.
       - name: Comment preview URL on PR
         if: steps.pr.outputs.result != ''
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           number: ${{ steps.pr.outputs.result }}
           header: cloudflare-preview-url
